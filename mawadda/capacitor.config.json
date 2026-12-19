@@ -1,0 +1,9 @@
+{
+  "appId": "app.mawadda.couples",
+  "appName": "Mawadda",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#1b1020"
+  }
+}

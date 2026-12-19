@@ -1,0 +1,2421 @@
+{
+ "version": 1,
+ "categories": [
+  {
+   "id": "amazon",
+   "name": {
+    "en": "Amazon",
+    "ar": "الأمازونية"
+   },
+   "enabled": true
+  },
+  {
+   "id": "bodyguard",
+   "name": {
+    "en": "Bodyguard",
+    "ar": "الحارس الشخصي"
+   },
+   "enabled": true
+  },
+  {
+   "id": "bull",
+   "name": {
+    "en": "Bull",
+    "ar": "الثور"
+   },
+   "enabled": true
+  },
+  {
+   "id": "bumpers",
+   "name": {
+    "en": "Bumpers",
+    "ar": "المصدّات"
+   },
+   "enabled": true
+  },
+  {
+   "id": "butterfly",
+   "name": {
+    "en": "Butterfly",
+    "ar": "الفراشة"
+   },
+   "enabled": true
+  },
+  {
+   "id": "cowgirl",
+   "name": {
+    "en": "Cowgirl",
+    "ar": "الفارسة"
+   },
+   "enabled": true
+  },
+  {
+   "id": "crab",
+   "name": {
+    "en": "Crab",
+    "ar": "السلطعون"
+   },
+   "enabled": true
+  },
+  {
+   "id": "cradle",
+   "name": {
+    "en": "Cradle",
+    "ar": "المهد"
+   },
+   "enabled": true
+  },
+  {
+   "id": "dancer",
+   "name": {
+    "en": "Dancer",
+    "ar": "الراقصة"
+   },
+   "enabled": true
+  },
+  {
+   "id": "doggy",
+   "name": {
+    "en": "Doggy Style",
+    "ar": "الوضع الخلفي"
+   },
+   "enabled": true
+  },
+  {
+   "id": "groundhog",
+   "name": {
+    "en": "Groundhog",
+    "ar": "المرموط"
+   },
+   "enabled": true
+  },
+  {
+   "id": "guard",
+   "name": {
+    "en": "Guard",
+    "ar": "الحارس"
+   },
+   "enabled": true
+  },
+  {
+   "id": "hanger",
+   "name": {
+    "en": "Hanger",
+    "ar": "المعلاق"
+   },
+   "enabled": true
+  },
+  {
+   "id": "car",
+   "name": {
+    "en": "In a Car",
+    "ar": "في السيارة"
+   },
+   "enabled": false
+  },
+  {
+   "id": "lap-dance",
+   "name": {
+    "en": "Lap Dance",
+    "ar": "رقصة الحضن"
+   },
+   "enabled": true
+  },
+  {
+   "id": "lotus",
+   "name": {
+    "en": "Lotus",
+    "ar": "اللوتس"
+   },
+   "enabled": true
+  },
+  {
+   "id": "missionary",
+   "name": {
+    "en": "Missionary",
+    "ar": "الوضع التقليدي"
+   },
+   "enabled": true
+  },
+  {
+   "id": "pile-driver",
+   "name": {
+    "en": "Pile Driver",
+    "ar": "الحفّار"
+   },
+   "enabled": true
+  },
+  {
+   "id": "rodeo",
+   "name": {
+    "en": "Rodeo",
+    "ar": "الروديو"
+   },
+   "enabled": true
+  },
+  {
+   "id": "saint",
+   "name": {
+    "en": "Saint",
+    "ar": "القديس"
+   },
+   "enabled": true
+  },
+  {
+   "id": "scissors",
+   "name": {
+    "en": "Scissors",
+    "ar": "المقص"
+   },
+   "enabled": true
+  },
+  {
+   "id": "sinner",
+   "name": {
+    "en": "Sinner",
+    "ar": "الخاطئ"
+   },
+   "enabled": true
+  },
+  {
+   "id": "spoons",
+   "name": {
+    "en": "Spoons",
+    "ar": "الملعقة"
+   },
+   "enabled": true
+  },
+  {
+   "id": "wheelbarrow",
+   "name": {
+    "en": "Wheelbarrow",
+    "ar": "عربة اليد"
+   },
+   "enabled": true
+  }
+ ],
+ "positions": [
+  {
+   "id": "amazon--amazon",
+   "category": "amazon",
+   "name": {
+    "en": "Amazon",
+    "ar": "الأمازونية"
+   },
+   "image": "assets/positions/amazon--amazon.webp",
+   "video": "assets/positions/amazon--amazon.mp4",
+   "rotated": false
+  },
+  {
+   "id": "amazon--amazon-180",
+   "category": "amazon",
+   "name": {
+    "en": "Amazon (180°)",
+    "ar": "الأمازونية (180°)"
+   },
+   "image": "assets/positions/amazon--amazon-180.webp",
+   "video": "assets/positions/amazon--amazon-180.mp4",
+   "rotated": true
+  },
+  {
+   "id": "amazon--planted-amazon",
+   "category": "amazon",
+   "name": {
+    "en": "Planted Amazon",
+    "ar": "الأمازونية الثابتة"
+   },
+   "image": "assets/positions/amazon--planted-amazon.webp",
+   "video": "assets/positions/amazon--planted-amazon.mp4",
+   "rotated": false
+  },
+  {
+   "id": "amazon--planted-amazon-180",
+   "category": "amazon",
+   "name": {
+    "en": "Planted Amazon (180°)",
+    "ar": "الأمازونية الثابتة (180°)"
+   },
+   "image": "assets/positions/amazon--planted-amazon-180.webp",
+   "video": "assets/positions/amazon--planted-amazon-180.mp4",
+   "rotated": true
+  },
+  {
+   "id": "amazon--standing-amazon",
+   "category": "amazon",
+   "name": {
+    "en": "Standing Amazon",
+    "ar": "الأمازونية الواقفة"
+   },
+   "image": "assets/positions/amazon--standing-amazon.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "amazon--standing-amazon-180",
+   "category": "amazon",
+   "name": {
+    "en": "Standing Amazon (180°)",
+    "ar": "الأمازونية الواقفة (180°)"
+   },
+   "image": "assets/positions/amazon--standing-amazon-180.webp",
+   "video": null,
+   "rotated": true
+  },
+  {
+   "id": "amazon--twisted-amazon",
+   "category": "amazon",
+   "name": {
+    "en": "Twisted Amazon",
+    "ar": "الأمازونية الملتوية"
+   },
+   "image": "assets/positions/amazon--twisted-amazon.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "bodyguard--bodyguard",
+   "category": "bodyguard",
+   "name": {
+    "en": "Bodyguard",
+    "ar": "الحارس الشخصي"
+   },
+   "image": "assets/positions/bodyguard--bodyguard.webp",
+   "video": "assets/positions/bodyguard--bodyguard.mp4",
+   "rotated": false
+  },
+  {
+   "id": "bodyguard--kneeling-bodyguard",
+   "category": "bodyguard",
+   "name": {
+    "en": "Kneeling Bodyguard",
+    "ar": "الحارس الشخصي الراكع"
+   },
+   "image": "assets/positions/bodyguard--kneeling-bodyguard.webp",
+   "video": "assets/positions/bodyguard--kneeling-bodyguard.mp4",
+   "rotated": false
+  },
+  {
+   "id": "bodyguard--raised-bodyguard",
+   "category": "bodyguard",
+   "name": {
+    "en": "Raised Bodyguard",
+    "ar": "الحارس الشخصي المرتفع"
+   },
+   "image": "assets/positions/bodyguard--raised-bodyguard.webp",
+   "video": "assets/positions/bodyguard--raised-bodyguard.mp4",
+   "rotated": false
+  },
+  {
+   "id": "bodyguard--sitting-bodyguard",
+   "category": "bodyguard",
+   "name": {
+    "en": "Sitting Bodyguard",
+    "ar": "الحارس الشخصي الجالس"
+   },
+   "image": "assets/positions/bodyguard--sitting-bodyguard.webp",
+   "video": "assets/positions/bodyguard--sitting-bodyguard.mp4",
+   "rotated": false
+  },
+  {
+   "id": "bull--bull",
+   "category": "bull",
+   "name": {
+    "en": "Bull",
+    "ar": "الثور"
+   },
+   "image": "assets/positions/bull--bull.webp",
+   "video": "assets/positions/bull--bull.mp4",
+   "rotated": false
+  },
+  {
+   "id": "bull--bulldog",
+   "category": "bull",
+   "name": {
+    "en": "Bulldog",
+    "ar": "البولدوغ"
+   },
+   "image": "assets/positions/bull--bulldog.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "bull--crabby-bull",
+   "category": "bull",
+   "name": {
+    "en": "Crabby Bull",
+    "ar": "الثور السلطعوني"
+   },
+   "image": "assets/positions/bull--crabby-bull.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "bull--downward-bull",
+   "category": "bull",
+   "name": {
+    "en": "Downward Bull",
+    "ar": "الثور المنخفض"
+   },
+   "image": "assets/positions/bull--downward-bull.webp",
+   "video": "assets/positions/bull--downward-bull.mp4",
+   "rotated": false
+  },
+  {
+   "id": "bull--folded-bull",
+   "category": "bull",
+   "name": {
+    "en": "Folded Bull",
+    "ar": "الثور المطوي"
+   },
+   "image": "assets/positions/bull--folded-bull.webp",
+   "video": "assets/positions/bull--folded-bull.mp4",
+   "rotated": false
+  },
+  {
+   "id": "bull--kneeling-bull-180",
+   "category": "bull",
+   "name": {
+    "en": "Kneeling Bull (180°)",
+    "ar": "الثور الراكع (180°)"
+   },
+   "image": "assets/positions/bull--kneeling-bull-180.webp",
+   "video": null,
+   "rotated": true
+  },
+  {
+   "id": "bull--planted-bull",
+   "category": "bull",
+   "name": {
+    "en": "Planted Bull",
+    "ar": "الثور الثابت"
+   },
+   "image": "assets/positions/bull--planted-bull.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "bull--pressed-bull",
+   "category": "bull",
+   "name": {
+    "en": "Pressed Bull",
+    "ar": "الثور المضغوط"
+   },
+   "image": "assets/positions/bull--pressed-bull.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "bull--sitting-bull",
+   "category": "bull",
+   "name": {
+    "en": "Sitting Bull",
+    "ar": "الثور الجالس"
+   },
+   "image": "assets/positions/bull--sitting-bull.webp",
+   "video": "assets/positions/bull--sitting-bull.mp4",
+   "rotated": false
+  },
+  {
+   "id": "bull--squatting-bull",
+   "category": "bull",
+   "name": {
+    "en": "Squatting Bull",
+    "ar": "الثور المتقرفص"
+   },
+   "image": "assets/positions/bull--squatting-bull.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "bull--squatting-bull-180",
+   "category": "bull",
+   "name": {
+    "en": "Squatting Bull (180°)",
+    "ar": "الثور المتقرفص (180°)"
+   },
+   "image": "assets/positions/bull--squatting-bull-180.webp",
+   "video": null,
+   "rotated": true
+  },
+  {
+   "id": "bumpers--bumper-battle",
+   "category": "bumpers",
+   "name": {
+    "en": "Bumper Battle",
+    "ar": "معركة المصدّات"
+   },
+   "image": "assets/positions/bumpers--bumper-battle.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "bumpers--bumper-tower",
+   "category": "bumpers",
+   "name": {
+    "en": "Bumper Tower",
+    "ar": "برج المصدّات"
+   },
+   "image": "assets/positions/bumpers--bumper-tower.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "bumpers--bumpers",
+   "category": "bumpers",
+   "name": {
+    "en": "Bumpers",
+    "ar": "المصدّات"
+   },
+   "image": "assets/positions/bumpers--bumpers.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "bumpers--closed-bumpers",
+   "category": "bumpers",
+   "name": {
+    "en": "Closed Bumpers",
+    "ar": "المصدّات المغلقة"
+   },
+   "image": "assets/positions/bumpers--closed-bumpers.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "bumpers--planted-bumpers",
+   "category": "bumpers",
+   "name": {
+    "en": "Planted Bumpers",
+    "ar": "المصدّات الثابتة"
+   },
+   "image": "assets/positions/bumpers--planted-bumpers.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "bumpers--pressed-bumpers",
+   "category": "bumpers",
+   "name": {
+    "en": "Pressed Bumpers",
+    "ar": "المصدّات المضغوطة"
+   },
+   "image": "assets/positions/bumpers--pressed-bumpers.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "bumpers--wrapped-bumpers",
+   "category": "bumpers",
+   "name": {
+    "en": "Wrapped Bumpers",
+    "ar": "المصدّات الملتفة"
+   },
+   "image": "assets/positions/bumpers--wrapped-bumpers.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "butterfly--butterfly",
+   "category": "butterfly",
+   "name": {
+    "en": "Butterfly",
+    "ar": "الفراشة"
+   },
+   "image": "assets/positions/butterfly--butterfly.webp",
+   "video": "assets/positions/butterfly--butterfly.mp4",
+   "rotated": false
+  },
+  {
+   "id": "butterfly--crossed-butterfly",
+   "category": "butterfly",
+   "name": {
+    "en": "Crossed Butterfly",
+    "ar": "الفراشة المتشابكة"
+   },
+   "image": "assets/positions/butterfly--crossed-butterfly.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "butterfly--folded-butterfly",
+   "category": "butterfly",
+   "name": {
+    "en": "Folded Butterfly",
+    "ar": "الفراشة المطوية"
+   },
+   "image": "assets/positions/butterfly--folded-butterfly.webp",
+   "video": "assets/positions/butterfly--folded-butterfly.mp4",
+   "rotated": false
+  },
+  {
+   "id": "butterfly--mixed-butterfly",
+   "category": "butterfly",
+   "name": {
+    "en": "Mixed Butterfly",
+    "ar": "الفراشة المختلطة"
+   },
+   "image": "assets/positions/butterfly--mixed-butterfly.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "butterfly--pressed-butterfly",
+   "category": "butterfly",
+   "name": {
+    "en": "Pressed Butterfly",
+    "ar": "الفراشة المضغوطة"
+   },
+   "image": "assets/positions/butterfly--pressed-butterfly.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "butterfly--split-butterfly",
+   "category": "butterfly",
+   "name": {
+    "en": "Split Butterfly",
+    "ar": "الفراشة المنفرجة"
+   },
+   "image": "assets/positions/butterfly--split-butterfly.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "butterfly--standing-butterfly",
+   "category": "butterfly",
+   "name": {
+    "en": "Standing Butterfly",
+    "ar": "الفراشة الواقفة"
+   },
+   "image": "assets/positions/butterfly--standing-butterfly.webp",
+   "video": "assets/positions/butterfly--standing-butterfly.mp4",
+   "rotated": false
+  },
+  {
+   "id": "butterfly--tucked-butterfly",
+   "category": "butterfly",
+   "name": {
+    "en": "Tucked Butterfly",
+    "ar": "الفراشة المنكمشة"
+   },
+   "image": "assets/positions/butterfly--tucked-butterfly.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "butterfly--twisted-butterfly",
+   "category": "butterfly",
+   "name": {
+    "en": "Twisted Butterfly",
+    "ar": "الفراشة الملتوية"
+   },
+   "image": "assets/positions/butterfly--twisted-butterfly.webp",
+   "video": "assets/positions/butterfly--twisted-butterfly.mp4",
+   "rotated": false
+  },
+  {
+   "id": "butterfly--wrapped-butterfly",
+   "category": "butterfly",
+   "name": {
+    "en": "Wrapped Butterfly",
+    "ar": "الفراشة الملتفة"
+   },
+   "image": "assets/positions/butterfly--wrapped-butterfly.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "cowgirl--aerial-cowgirl",
+   "category": "cowgirl",
+   "name": {
+    "en": "Aerial Cowgirl",
+    "ar": "الفارسة الهوائية"
+   },
+   "image": "assets/positions/cowgirl--aerial-cowgirl.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "cowgirl--collapsed-cowgirl",
+   "category": "cowgirl",
+   "name": {
+    "en": "Collapsed Cowgirl",
+    "ar": "الفارسة المنهارة"
+   },
+   "image": "assets/positions/cowgirl--collapsed-cowgirl.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "cowgirl--cowgirl",
+   "category": "cowgirl",
+   "name": {
+    "en": "Cowgirl",
+    "ar": "الفارسة"
+   },
+   "image": "assets/positions/cowgirl--cowgirl.webp",
+   "video": "assets/positions/cowgirl--cowgirl.mp4",
+   "rotated": false
+  },
+  {
+   "id": "cowgirl--lazy-cowgirl",
+   "category": "cowgirl",
+   "name": {
+    "en": "Lazy Cowgirl",
+    "ar": "الفارسة الكسولة"
+   },
+   "image": "assets/positions/cowgirl--lazy-cowgirl.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "cowgirl--lunging-cowgirl",
+   "category": "cowgirl",
+   "name": {
+    "en": "Lunging Cowgirl",
+    "ar": "الفارسة المندفعة"
+   },
+   "image": "assets/positions/cowgirl--lunging-cowgirl.webp",
+   "video": "assets/positions/cowgirl--lunging-cowgirl.mp4",
+   "rotated": false
+  },
+  {
+   "id": "cowgirl--lying-cowgirl",
+   "category": "cowgirl",
+   "name": {
+    "en": "Lying Cowgirl",
+    "ar": "الفارسة المستلقية"
+   },
+   "image": "assets/positions/cowgirl--lying-cowgirl.webp",
+   "video": "assets/positions/cowgirl--lying-cowgirl.mp4",
+   "rotated": false
+  },
+  {
+   "id": "cowgirl--planted-cowgirl",
+   "category": "cowgirl",
+   "name": {
+    "en": "Planted Cowgirl",
+    "ar": "الفارسة الثابتة"
+   },
+   "image": "assets/positions/cowgirl--planted-cowgirl.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "cowgirl--pressed-cowgirl",
+   "category": "cowgirl",
+   "name": {
+    "en": "Pressed Cowgirl",
+    "ar": "الفارسة المضغوطة"
+   },
+   "image": "assets/positions/cowgirl--pressed-cowgirl.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "cowgirl--scissored-cowgirl",
+   "category": "cowgirl",
+   "name": {
+    "en": "Scissored Cowgirl",
+    "ar": "الفارسة المتقاطعة"
+   },
+   "image": "assets/positions/cowgirl--scissored-cowgirl.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "cowgirl--squatting-cowgirl",
+   "category": "cowgirl",
+   "name": {
+    "en": "Squatting Cowgirl",
+    "ar": "الفارسة المتقرفصة"
+   },
+   "image": "assets/positions/cowgirl--squatting-cowgirl.webp",
+   "video": "assets/positions/cowgirl--squatting-cowgirl.mp4",
+   "rotated": false
+  },
+  {
+   "id": "cowgirl--standing-cowgirl",
+   "category": "cowgirl",
+   "name": {
+    "en": "Standing Cowgirl",
+    "ar": "الفارسة الواقفة"
+   },
+   "image": "assets/positions/cowgirl--standing-cowgirl.webp",
+   "video": "assets/positions/cowgirl--standing-cowgirl.mp4",
+   "rotated": false
+  },
+  {
+   "id": "crab--crab",
+   "category": "crab",
+   "name": {
+    "en": "Crab",
+    "ar": "السلطعون"
+   },
+   "image": "assets/positions/crab--crab.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "crab--crab-180",
+   "category": "crab",
+   "name": {
+    "en": "Crab (180°)",
+    "ar": "السلطعون (180°)"
+   },
+   "image": "assets/positions/crab--crab-180.webp",
+   "video": "assets/positions/crab--crab-180.mp4",
+   "rotated": true
+  },
+  {
+   "id": "crab--tilted-crab",
+   "category": "crab",
+   "name": {
+    "en": "Tilted Crab",
+    "ar": "السلطعون المائل"
+   },
+   "image": "assets/positions/crab--tilted-crab.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "crab--twisted-crab",
+   "category": "crab",
+   "name": {
+    "en": "Twisted Crab",
+    "ar": "السلطعون الملتوي"
+   },
+   "image": "assets/positions/crab--twisted-crab.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "cradle--crabby-cradle",
+   "category": "cradle",
+   "name": {
+    "en": "Crabby Cradle",
+    "ar": "المهد السلطعوني"
+   },
+   "image": "assets/positions/cradle--crabby-cradle.webp",
+   "video": "assets/positions/cradle--crabby-cradle.mp4",
+   "rotated": false
+  },
+  {
+   "id": "cradle--cradle",
+   "category": "cradle",
+   "name": {
+    "en": "Cradle",
+    "ar": "المهد"
+   },
+   "image": "assets/positions/cradle--cradle.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "cradle--folded-cradle",
+   "category": "cradle",
+   "name": {
+    "en": "Folded Cradle",
+    "ar": "المهد المطوي"
+   },
+   "image": "assets/positions/cradle--folded-cradle.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "cradle--kneeling-cradle",
+   "category": "cradle",
+   "name": {
+    "en": "Kneeling Cradle",
+    "ar": "المهد الراكع"
+   },
+   "image": "assets/positions/cradle--kneeling-cradle.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "cradle--lazy-cradle",
+   "category": "cradle",
+   "name": {
+    "en": "Lazy Cradle",
+    "ar": "المهد الكسول"
+   },
+   "image": "assets/positions/cradle--lazy-cradle.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "cradle--mixed-cradle",
+   "category": "cradle",
+   "name": {
+    "en": "Mixed Cradle",
+    "ar": "المهد المختلط"
+   },
+   "image": "assets/positions/cradle--mixed-cradle.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "cradle--wrapped-cradle",
+   "category": "cradle",
+   "name": {
+    "en": "Wrapped Cradle",
+    "ar": "المهد الملتف"
+   },
+   "image": "assets/positions/cradle--wrapped-cradle.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "dancer--aerial-dancer",
+   "category": "dancer",
+   "name": {
+    "en": "Aerial Dancer",
+    "ar": "الراقصة الهوائية"
+   },
+   "image": "assets/positions/dancer--aerial-dancer.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "dancer--dancer",
+   "category": "dancer",
+   "name": {
+    "en": "Dancer",
+    "ar": "الراقصة"
+   },
+   "image": "assets/positions/dancer--dancer.webp",
+   "video": "assets/positions/dancer--dancer.mp4",
+   "rotated": false
+  },
+  {
+   "id": "dancer--dipping-dancer",
+   "category": "dancer",
+   "name": {
+    "en": "Dipping Dancer",
+    "ar": "الراقصة الهابطة"
+   },
+   "image": "assets/positions/dancer--dipping-dancer.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "dancer--mixed-dancer",
+   "category": "dancer",
+   "name": {
+    "en": "Mixed Dancer",
+    "ar": "الراقصة المختلطة"
+   },
+   "image": "assets/positions/dancer--mixed-dancer.webp",
+   "video": "assets/positions/dancer--mixed-dancer.mp4",
+   "rotated": false
+  },
+  {
+   "id": "dancer--raised-dancer",
+   "category": "dancer",
+   "name": {
+    "en": "Raised Dancer",
+    "ar": "الراقصة المرتفعة"
+   },
+   "image": "assets/positions/dancer--raised-dancer.webp",
+   "video": "assets/positions/dancer--raised-dancer.mp4",
+   "rotated": false
+  },
+  {
+   "id": "dancer--split-dancer",
+   "category": "dancer",
+   "name": {
+    "en": "Split Dancer",
+    "ar": "الراقصة المنفرجة"
+   },
+   "image": "assets/positions/dancer--split-dancer.webp",
+   "video": "assets/positions/dancer--split-dancer.mp4",
+   "rotated": false
+  },
+  {
+   "id": "dancer--wrapped-dancer",
+   "category": "dancer",
+   "name": {
+    "en": "Wrapped Dancer",
+    "ar": "الراقصة الملتفة"
+   },
+   "image": "assets/positions/dancer--wrapped-dancer.webp",
+   "video": "assets/positions/dancer--wrapped-dancer.mp4",
+   "rotated": false
+  },
+  {
+   "id": "doggy--closed-doggy",
+   "category": "doggy",
+   "name": {
+    "en": "Closed Doggy Style",
+    "ar": "الوضع الخلفي المغلق"
+   },
+   "image": "assets/positions/doggy--closed-doggy.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "doggy--doggy",
+   "category": "doggy",
+   "name": {
+    "en": "Doggy Style",
+    "ar": "الوضع الخلفي"
+   },
+   "image": "assets/positions/doggy--doggy.webp",
+   "video": "assets/positions/doggy--doggy.mp4",
+   "rotated": false
+  },
+  {
+   "id": "doggy--downward-doggy",
+   "category": "doggy",
+   "name": {
+    "en": "Downward Doggy Style",
+    "ar": "الوضع الخلفي المنخفض"
+   },
+   "image": "assets/positions/doggy--downward-doggy.webp",
+   "video": "assets/positions/doggy--downward-doggy.mp4",
+   "rotated": false
+  },
+  {
+   "id": "doggy--facedown-doggy",
+   "category": "doggy",
+   "name": {
+    "en": "Facedown Doggy Style",
+    "ar": "الوضع الخلفي المنكفئ"
+   },
+   "image": "assets/positions/doggy--facedown-doggy.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "doggy--fire-hydrant",
+   "category": "doggy",
+   "name": {
+    "en": "Fire Hydrant",
+    "ar": "صنبور الإطفاء"
+   },
+   "image": "assets/positions/doggy--fire-hydrant.webp",
+   "video": "assets/positions/doggy--fire-hydrant.mp4",
+   "rotated": false
+  },
+  {
+   "id": "doggy--froggy-doggy",
+   "category": "doggy",
+   "name": {
+    "en": "Froggy Doggy Style",
+    "ar": "الوضع الخلفي الضفدعي"
+   },
+   "image": "assets/positions/doggy--froggy-doggy.webp",
+   "video": "assets/positions/doggy--froggy-doggy.mp4",
+   "rotated": false
+  },
+  {
+   "id": "doggy--inverted-doggy",
+   "category": "doggy",
+   "name": {
+    "en": "Inverted Doggy Style",
+    "ar": "الوضع الخلفي المقلوب"
+   },
+   "image": "assets/positions/doggy--inverted-doggy.webp",
+   "video": "assets/positions/doggy--inverted-doggy.mp4",
+   "rotated": false
+  },
+  {
+   "id": "doggy--lazy-doggy",
+   "category": "doggy",
+   "name": {
+    "en": "Lazy Doggy Style",
+    "ar": "الوضع الخلفي الكسول"
+   },
+   "image": "assets/positions/doggy--lazy-doggy.webp",
+   "video": "assets/positions/doggy--lazy-doggy.mp4",
+   "rotated": false
+  },
+  {
+   "id": "doggy--raised-doggy",
+   "category": "doggy",
+   "name": {
+    "en": "Raised Doggy Style",
+    "ar": "الوضع الخلفي المرتفع"
+   },
+   "image": "assets/positions/doggy--raised-doggy.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "doggy--restrained-doggy",
+   "category": "doggy",
+   "name": {
+    "en": "Restrained Doggy Style",
+    "ar": "الوضع الخلفي المقيّد"
+   },
+   "image": "assets/positions/doggy--restrained-doggy.webp",
+   "video": "assets/positions/doggy--restrained-doggy.mp4",
+   "rotated": false
+  },
+  {
+   "id": "doggy--squatting-doggy",
+   "category": "doggy",
+   "name": {
+    "en": "Squatting Doggy Style",
+    "ar": "الوضع الخلفي المتقرفص"
+   },
+   "image": "assets/positions/doggy--squatting-doggy.webp",
+   "video": "assets/positions/doggy--squatting-doggy.mp4",
+   "rotated": false
+  },
+  {
+   "id": "doggy--standing-doggy",
+   "category": "doggy",
+   "name": {
+    "en": "Standing Doggy Style",
+    "ar": "الوضع الخلفي الواقف"
+   },
+   "image": "assets/positions/doggy--standing-doggy.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "doggy--standing-fire-hydrant",
+   "category": "doggy",
+   "name": {
+    "en": "Standing Fire Hydrant",
+    "ar": "صنبور الإطفاء الواقف"
+   },
+   "image": "assets/positions/doggy--standing-fire-hydrant.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "doggy--supported-standing-doggy",
+   "category": "doggy",
+   "name": {
+    "en": "Supported Standing Doggy Style",
+    "ar": "الوضع الخلفي المدعوم الواقف"
+   },
+   "image": "assets/positions/doggy--supported-standing-doggy.webp",
+   "video": "assets/positions/doggy--supported-standing-doggy.mp4",
+   "rotated": false
+  },
+  {
+   "id": "groundhog--crabby-groundhog",
+   "category": "groundhog",
+   "name": {
+    "en": "Crabby Groundhog",
+    "ar": "المرموط السلطعوني"
+   },
+   "image": "assets/positions/groundhog--crabby-groundhog.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "groundhog--groundhog",
+   "category": "groundhog",
+   "name": {
+    "en": "Groundhog",
+    "ar": "المرموط"
+   },
+   "image": "assets/positions/groundhog--groundhog.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "groundhog--lying-groundhog",
+   "category": "groundhog",
+   "name": {
+    "en": "Lying Groundhog",
+    "ar": "المرموط المستلقي"
+   },
+   "image": "assets/positions/groundhog--lying-groundhog.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "groundhog--lying-groundhog-180",
+   "category": "groundhog",
+   "name": {
+    "en": "Lying Groundhog (180°)",
+    "ar": "المرموط المستلقي (180°)"
+   },
+   "image": "assets/positions/groundhog--lying-groundhog-180.webp",
+   "video": "assets/positions/groundhog--lying-groundhog-180.mp4",
+   "rotated": true
+  },
+  {
+   "id": "groundhog--mounted-groundhog",
+   "category": "groundhog",
+   "name": {
+    "en": "Mounted Groundhog",
+    "ar": "المرموط المعتلي"
+   },
+   "image": "assets/positions/groundhog--mounted-groundhog.webp",
+   "video": "assets/positions/groundhog--mounted-groundhog.mp4",
+   "rotated": false
+  },
+  {
+   "id": "groundhog--open-groundhog",
+   "category": "groundhog",
+   "name": {
+    "en": "Open Groundhog",
+    "ar": "المرموط المفتوح"
+   },
+   "image": "assets/positions/groundhog--open-groundhog.webp",
+   "video": "assets/positions/groundhog--open-groundhog.mp4",
+   "rotated": false
+  },
+  {
+   "id": "groundhog--planted-groundhog",
+   "category": "groundhog",
+   "name": {
+    "en": "Planted Groundhog",
+    "ar": "المرموط الثابت"
+   },
+   "image": "assets/positions/groundhog--planted-groundhog.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "groundhog--snared-groundhog",
+   "category": "groundhog",
+   "name": {
+    "en": "Snared Groundhog",
+    "ar": "المرموط المحاصر"
+   },
+   "image": "assets/positions/groundhog--snared-groundhog.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "groundhog--squatting-groundhog",
+   "category": "groundhog",
+   "name": {
+    "en": "Squatting Groundhog",
+    "ar": "المرموط المتقرفص"
+   },
+   "image": "assets/positions/groundhog--squatting-groundhog.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "groundhog--standing-groundhog",
+   "category": "groundhog",
+   "name": {
+    "en": "Standing Groundhog",
+    "ar": "المرموط الواقف"
+   },
+   "image": "assets/positions/groundhog--standing-groundhog.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "guard--arched-guard",
+   "category": "guard",
+   "name": {
+    "en": "Arched Guard",
+    "ar": "الحارس المقوّس"
+   },
+   "image": "assets/positions/guard--arched-guard.webp",
+   "video": "assets/positions/guard--arched-guard.mp4",
+   "rotated": false
+  },
+  {
+   "id": "guard--bridged-guard",
+   "category": "guard",
+   "name": {
+    "en": "Bridged Guard",
+    "ar": "الحارس الجسري"
+   },
+   "image": "assets/positions/guard--bridged-guard.webp",
+   "video": "assets/positions/guard--bridged-guard.mp4",
+   "rotated": false
+  },
+  {
+   "id": "guard--folded-guard",
+   "category": "guard",
+   "name": {
+    "en": "Folded Guard",
+    "ar": "الحارس المطوي"
+   },
+   "image": "assets/positions/guard--folded-guard.webp",
+   "video": "assets/positions/guard--folded-guard.mp4",
+   "rotated": false
+  },
+  {
+   "id": "guard--guard",
+   "category": "guard",
+   "name": {
+    "en": "Guard",
+    "ar": "الحارس"
+   },
+   "image": "assets/positions/guard--guard.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "guard--mixed-guard",
+   "category": "guard",
+   "name": {
+    "en": "Mixed Guard",
+    "ar": "الحارس المختلط"
+   },
+   "image": "assets/positions/guard--mixed-guard.webp",
+   "video": "assets/positions/guard--mixed-guard.mp4",
+   "rotated": false
+  },
+  {
+   "id": "guard--pressed-guard",
+   "category": "guard",
+   "name": {
+    "en": "Pressed Guard",
+    "ar": "الحارس المضغوط"
+   },
+   "image": "assets/positions/guard--pressed-guard.webp",
+   "video": "assets/positions/guard--pressed-guard.mp4",
+   "rotated": false
+  },
+  {
+   "id": "guard--tilted-guard",
+   "category": "guard",
+   "name": {
+    "en": "Tilted Guard",
+    "ar": "الحارس المائل"
+   },
+   "image": "assets/positions/guard--tilted-guard.webp",
+   "video": "assets/positions/guard--tilted-guard.mp4",
+   "rotated": false
+  },
+  {
+   "id": "guard--twisted-guard",
+   "category": "guard",
+   "name": {
+    "en": "Twisted Guard",
+    "ar": "الحارس الملتوي"
+   },
+   "image": "assets/positions/guard--twisted-guard.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "guard--wrapped-guard",
+   "category": "guard",
+   "name": {
+    "en": "Wrapped Guard",
+    "ar": "الحارس الملتف"
+   },
+   "image": "assets/positions/guard--wrapped-guard.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "hanger--hanger",
+   "category": "hanger",
+   "name": {
+    "en": "Hanger",
+    "ar": "المعلاق"
+   },
+   "image": "assets/positions/hanger--hanger.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "hanger--lazy-hanger",
+   "category": "hanger",
+   "name": {
+    "en": "Lazy Hanger",
+    "ar": "المعلاق الكسول"
+   },
+   "image": "assets/positions/hanger--lazy-hanger.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "hanger--mixed-hanger",
+   "category": "hanger",
+   "name": {
+    "en": "Mixed Hanger",
+    "ar": "المعلاق المختلط"
+   },
+   "image": "assets/positions/hanger--mixed-hanger.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "hanger--tilted-hanger",
+   "category": "hanger",
+   "name": {
+    "en": "Tilted Hanger",
+    "ar": "المعلاق المائل"
+   },
+   "image": "assets/positions/hanger--tilted-hanger.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "hanger--wrapped-hanger",
+   "category": "hanger",
+   "name": {
+    "en": "Wrapped Hanger",
+    "ar": "المعلاق الملتف"
+   },
+   "image": "assets/positions/hanger--wrapped-hanger.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "car--drivers-open-lap-dance",
+   "category": "car",
+   "name": {
+    "en": "Driver's Open Lap Dance",
+    "ar": "في السيارة 1"
+   },
+   "image": "assets/positions/car--drivers-open-lap-dance.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "car--drivers-road-head",
+   "category": "car",
+   "name": {
+    "en": "Driver's Road Head",
+    "ar": "في السيارة 2"
+   },
+   "image": "assets/positions/car--drivers-road-head.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "car--shotgun-collapsed-cowgirl",
+   "category": "car",
+   "name": {
+    "en": "Shotgun Collapsed Cowgirl",
+    "ar": "في السيارة 3"
+   },
+   "image": "assets/positions/car--shotgun-collapsed-cowgirl.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "car--shotgun-doggy",
+   "category": "car",
+   "name": {
+    "en": "Shotgun Doggy",
+    "ar": "في السيارة 4"
+   },
+   "image": "assets/positions/car--shotgun-doggy.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "car--shotgun-open-butterfly",
+   "category": "car",
+   "name": {
+    "en": "Shotgun Open Butterfly",
+    "ar": "في السيارة 5"
+   },
+   "image": "assets/positions/car--shotgun-open-butterfly.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "car--shotgun-open-lap-dance",
+   "category": "car",
+   "name": {
+    "en": "Shotgun Open Lap Dance",
+    "ar": "في السيارة 6"
+   },
+   "image": "assets/positions/car--shotgun-open-lap-dance.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "car--shotgun-open-missionary",
+   "category": "car",
+   "name": {
+    "en": "Shotgun Open Missionary",
+    "ar": "في السيارة 7"
+   },
+   "image": "assets/positions/car--shotgun-open-missionary.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "car--shotgun-road-head",
+   "category": "car",
+   "name": {
+    "en": "Shotgun Road Head",
+    "ar": "في السيارة 8"
+   },
+   "image": "assets/positions/car--shotgun-road-head.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "car--shotgun-rodeo",
+   "category": "car",
+   "name": {
+    "en": "Shotgun Rodeo",
+    "ar": "في السيارة 9"
+   },
+   "image": "assets/positions/car--shotgun-rodeo.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "car--shotgun-servant",
+   "category": "car",
+   "name": {
+    "en": "Shotgun Servant",
+    "ar": "في السيارة 10"
+   },
+   "image": "assets/positions/car--shotgun-servant.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "car--shotgun-sinner",
+   "category": "car",
+   "name": {
+    "en": "Shotgun Sinner",
+    "ar": "في السيارة 11"
+   },
+   "image": "assets/positions/car--shotgun-sinner.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "car--shotgun-tucked-groundhog",
+   "category": "car",
+   "name": {
+    "en": "Shotgun Tucked Groundhog",
+    "ar": "في السيارة 12"
+   },
+   "image": "assets/positions/car--shotgun-tucked-groundhog.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "lap-dance--kneeling-lap-dance",
+   "category": "lap-dance",
+   "name": {
+    "en": "Kneeling Lap Dance",
+    "ar": "رقصة الحضن الراكعة"
+   },
+   "image": "assets/positions/lap-dance--kneeling-lap-dance.webp",
+   "video": "assets/positions/lap-dance--kneeling-lap-dance.mp4",
+   "rotated": false
+  },
+  {
+   "id": "lap-dance--kneeling-lap-dance-180",
+   "category": "lap-dance",
+   "name": {
+    "en": "Kneeling Lap Dance (180°)",
+    "ar": "رقصة الحضن الراكعة (180°)"
+   },
+   "image": "assets/positions/lap-dance--kneeling-lap-dance-180.webp",
+   "video": "assets/positions/lap-dance--kneeling-lap-dance-180.mp4",
+   "rotated": true
+  },
+  {
+   "id": "lap-dance--lap-dance",
+   "category": "lap-dance",
+   "name": {
+    "en": "Lap Dance",
+    "ar": "رقصة الحضن"
+   },
+   "image": "assets/positions/lap-dance--lap-dance.webp",
+   "video": "assets/positions/lap-dance--lap-dance.mp4",
+   "rotated": false
+  },
+  {
+   "id": "lap-dance--lap-dance-180",
+   "category": "lap-dance",
+   "name": {
+    "en": "Lap Dance (180°)",
+    "ar": "رقصة الحضن (180°)"
+   },
+   "image": "assets/positions/lap-dance--lap-dance-180.webp",
+   "video": null,
+   "rotated": true
+  },
+  {
+   "id": "lap-dance--open-lap-dance",
+   "category": "lap-dance",
+   "name": {
+    "en": "Open Lap Dance",
+    "ar": "رقصة الحضن المفتوحة"
+   },
+   "image": "assets/positions/lap-dance--open-lap-dance.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "lap-dance--reclined-lap-dance-180",
+   "category": "lap-dance",
+   "name": {
+    "en": "Reclined Lap Dance (180°)",
+    "ar": "رقصة الحضن المتكئة (180°)"
+   },
+   "image": "assets/positions/lap-dance--reclined-lap-dance-180.webp",
+   "video": null,
+   "rotated": true
+  },
+  {
+   "id": "lap-dance--squatting-lap-dance",
+   "category": "lap-dance",
+   "name": {
+    "en": "Squatting Lap Dance",
+    "ar": "رقصة الحضن المتقرفصة"
+   },
+   "image": "assets/positions/lap-dance--squatting-lap-dance.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "lap-dance--squatting-lap-dance-180",
+   "category": "lap-dance",
+   "name": {
+    "en": "Squatting Lap Dance (180°)",
+    "ar": "رقصة الحضن المتقرفصة (180°)"
+   },
+   "image": "assets/positions/lap-dance--squatting-lap-dance-180.webp",
+   "video": null,
+   "rotated": true
+  },
+  {
+   "id": "lap-dance--tilted-lap-dance",
+   "category": "lap-dance",
+   "name": {
+    "en": "Tilted Lap Dance",
+    "ar": "رقصة الحضن المائلة"
+   },
+   "image": "assets/positions/lap-dance--tilted-lap-dance.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "lap-dance--twisted-lap-dance",
+   "category": "lap-dance",
+   "name": {
+    "en": "Twisted Lap Dance",
+    "ar": "رقصة الحضن الملتوية"
+   },
+   "image": "assets/positions/lap-dance--twisted-lap-dance.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "lotus--crabby-lotus",
+   "category": "lotus",
+   "name": {
+    "en": "Crabby Lotus",
+    "ar": "اللوتس السلطعوني"
+   },
+   "image": "assets/positions/lotus--crabby-lotus.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "lotus--folded-lotus",
+   "category": "lotus",
+   "name": {
+    "en": "Folded Lotus",
+    "ar": "اللوتس المطوي"
+   },
+   "image": "assets/positions/lotus--folded-lotus.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "lotus--kneeling-lotus",
+   "category": "lotus",
+   "name": {
+    "en": "Kneeling Lotus",
+    "ar": "اللوتس الراكع"
+   },
+   "image": "assets/positions/lotus--kneeling-lotus.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "lotus--lazy-lotus",
+   "category": "lotus",
+   "name": {
+    "en": "Lazy Lotus",
+    "ar": "اللوتس الكسول"
+   },
+   "image": "assets/positions/lotus--lazy-lotus.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "lotus--lotus",
+   "category": "lotus",
+   "name": {
+    "en": "Lotus",
+    "ar": "اللوتس"
+   },
+   "image": "assets/positions/lotus--lotus.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "lotus--mixed-lotus",
+   "category": "lotus",
+   "name": {
+    "en": "Mixed Lotus",
+    "ar": "اللوتس المختلط"
+   },
+   "image": "assets/positions/lotus--mixed-lotus.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "lotus--wrapped-lotus",
+   "category": "lotus",
+   "name": {
+    "en": "Wrapped Lotus",
+    "ar": "اللوتس الملتف"
+   },
+   "image": "assets/positions/lotus--wrapped-lotus.webp",
+   "video": "assets/positions/lotus--wrapped-lotus.mp4",
+   "rotated": false
+  },
+  {
+   "id": "missionary--closed-missionary",
+   "category": "missionary",
+   "name": {
+    "en": "Closed Missionary",
+    "ar": "الوضع التقليدي المغلق"
+   },
+   "image": "assets/positions/missionary--closed-missionary.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "missionary--folded-missionary",
+   "category": "missionary",
+   "name": {
+    "en": "Folded Missionary",
+    "ar": "الوضع التقليدي المطوي"
+   },
+   "image": "assets/positions/missionary--folded-missionary.webp",
+   "video": "assets/positions/missionary--folded-missionary.mp4",
+   "rotated": false
+  },
+  {
+   "id": "missionary--kneeling-missionary",
+   "category": "missionary",
+   "name": {
+    "en": "Kneeling Missionary",
+    "ar": "الوضع التقليدي الراكع"
+   },
+   "image": "assets/positions/missionary--kneeling-missionary.webp",
+   "video": "assets/positions/missionary--kneeling-missionary.mp4",
+   "rotated": false
+  },
+  {
+   "id": "missionary--missionary",
+   "category": "missionary",
+   "name": {
+    "en": "Missionary",
+    "ar": "الوضع التقليدي"
+   },
+   "image": "assets/positions/missionary--missionary.webp",
+   "video": "assets/positions/missionary--missionary.mp4",
+   "rotated": false
+  },
+  {
+   "id": "missionary--mixed-missionary",
+   "category": "missionary",
+   "name": {
+    "en": "Mixed Missionary",
+    "ar": "الوضع التقليدي المختلط"
+   },
+   "image": "assets/positions/missionary--mixed-missionary.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "missionary--open-missionary",
+   "category": "missionary",
+   "name": {
+    "en": "Open Missionary",
+    "ar": "الوضع التقليدي المفتوح"
+   },
+   "image": "assets/positions/missionary--open-missionary.webp",
+   "video": "assets/positions/missionary--open-missionary.mp4",
+   "rotated": false
+  },
+  {
+   "id": "missionary--oystered-missionary",
+   "category": "missionary",
+   "name": {
+    "en": "Oystered Missionary",
+    "ar": "الوضع التقليدي المحاري"
+   },
+   "image": "assets/positions/missionary--oystered-missionary.webp",
+   "video": "assets/positions/missionary--oystered-missionary.mp4",
+   "rotated": false
+  },
+  {
+   "id": "missionary--split-missionary",
+   "category": "missionary",
+   "name": {
+    "en": "Split Missionary",
+    "ar": "الوضع التقليدي المنفرج"
+   },
+   "image": "assets/positions/missionary--split-missionary.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "missionary--tilted-missionary",
+   "category": "missionary",
+   "name": {
+    "en": "Tilted Missionary",
+    "ar": "الوضع التقليدي المائل"
+   },
+   "image": "assets/positions/missionary--tilted-missionary.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "missionary--tucked-missionary",
+   "category": "missionary",
+   "name": {
+    "en": "Tucked Missionary",
+    "ar": "الوضع التقليدي المنكمش"
+   },
+   "image": "assets/positions/missionary--tucked-missionary.webp",
+   "video": "assets/positions/missionary--tucked-missionary.mp4",
+   "rotated": false
+  },
+  {
+   "id": "missionary--tucked-missionary-180",
+   "category": "missionary",
+   "name": {
+    "en": "Tucked Missionary (180°)",
+    "ar": "الوضع التقليدي المنكمش (180°)"
+   },
+   "image": "assets/positions/missionary--tucked-missionary-180.webp",
+   "video": null,
+   "rotated": true
+  },
+  {
+   "id": "missionary--twisted-missionary",
+   "category": "missionary",
+   "name": {
+    "en": "Twisted Missionary",
+    "ar": "الوضع التقليدي الملتوي"
+   },
+   "image": "assets/positions/missionary--twisted-missionary.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "missionary--upright-missionary",
+   "category": "missionary",
+   "name": {
+    "en": "Upright Missionary",
+    "ar": "الوضع التقليدي المنتصب"
+   },
+   "image": "assets/positions/missionary--upright-missionary.webp",
+   "video": "assets/positions/missionary--upright-missionary.mp4",
+   "rotated": false
+  },
+  {
+   "id": "missionary--wrapped-missionary",
+   "category": "missionary",
+   "name": {
+    "en": "Wrapped Missionary",
+    "ar": "الوضع التقليدي الملتف"
+   },
+   "image": "assets/positions/missionary--wrapped-missionary.webp",
+   "video": "assets/positions/missionary--wrapped-missionary.mp4",
+   "rotated": false
+  },
+  {
+   "id": "pile-driver--grounded-pile-driver",
+   "category": "pile-driver",
+   "name": {
+    "en": "Grounded Pile Driver",
+    "ar": "الحفّار الأرضي"
+   },
+   "image": "assets/positions/pile-driver--grounded-pile-driver.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "pile-driver--pile-driver",
+   "category": "pile-driver",
+   "name": {
+    "en": "Pile Driver",
+    "ar": "الحفّار"
+   },
+   "image": "assets/positions/pile-driver--pile-driver.webp",
+   "video": "assets/positions/pile-driver--pile-driver.mp4",
+   "rotated": false
+  },
+  {
+   "id": "pile-driver--pile-driver-180",
+   "category": "pile-driver",
+   "name": {
+    "en": "Pile Driver (180°)",
+    "ar": "الحفّار (180°)"
+   },
+   "image": "assets/positions/pile-driver--pile-driver-180.webp",
+   "video": "assets/positions/pile-driver--pile-driver-180.mp4",
+   "rotated": true
+  },
+  {
+   "id": "pile-driver--squatting-pile-driver",
+   "category": "pile-driver",
+   "name": {
+    "en": "Squatting Pile Driver",
+    "ar": "الحفّار المتقرفص"
+   },
+   "image": "assets/positions/pile-driver--squatting-pile-driver.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "pile-driver--squatting-pile-driver-180",
+   "category": "pile-driver",
+   "name": {
+    "en": "Squatting Pile Driver (180°)",
+    "ar": "الحفّار المتقرفص (180°)"
+   },
+   "image": "assets/positions/pile-driver--squatting-pile-driver-180.webp",
+   "video": "assets/positions/pile-driver--squatting-pile-driver-180.mp4",
+   "rotated": true
+  },
+  {
+   "id": "pile-driver--twisted-pile-driver",
+   "category": "pile-driver",
+   "name": {
+    "en": "Twisted Pile Driver",
+    "ar": "الحفّار الملتوي"
+   },
+   "image": "assets/positions/pile-driver--twisted-pile-driver.webp",
+   "video": "assets/positions/pile-driver--twisted-pile-driver.mp4",
+   "rotated": false
+  },
+  {
+   "id": "rodeo--lazy-rodeo",
+   "category": "rodeo",
+   "name": {
+    "en": "Lazy Rodeo",
+    "ar": "الروديو الكسول"
+   },
+   "image": "assets/positions/rodeo--lazy-rodeo.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "rodeo--lying-rodeo",
+   "category": "rodeo",
+   "name": {
+    "en": "Lying Rodeo",
+    "ar": "الروديو المستلقي"
+   },
+   "image": "assets/positions/rodeo--lying-rodeo.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "rodeo--open-rodeo",
+   "category": "rodeo",
+   "name": {
+    "en": "Open Rodeo",
+    "ar": "الروديو المفتوح"
+   },
+   "image": "assets/positions/rodeo--open-rodeo.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "rodeo--planted-rodeo",
+   "category": "rodeo",
+   "name": {
+    "en": "Planted Rodeo",
+    "ar": "الروديو الثابت"
+   },
+   "image": "assets/positions/rodeo--planted-rodeo.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "rodeo--rodeo",
+   "category": "rodeo",
+   "name": {
+    "en": "Rodeo",
+    "ar": "الروديو"
+   },
+   "image": "assets/positions/rodeo--rodeo.webp",
+   "video": "assets/positions/rodeo--rodeo.mp4",
+   "rotated": false
+  },
+  {
+   "id": "rodeo--squatting-open-rodeo",
+   "category": "rodeo",
+   "name": {
+    "en": "Squatting Open Rodeo",
+    "ar": "الروديو المتقرفص المفتوح"
+   },
+   "image": "assets/positions/rodeo--squatting-open-rodeo.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "rodeo--squatting-rodeo",
+   "category": "rodeo",
+   "name": {
+    "en": "Squatting Rodeo",
+    "ar": "الروديو المتقرفص"
+   },
+   "image": "assets/positions/rodeo--squatting-rodeo.webp",
+   "video": "assets/positions/rodeo--squatting-rodeo.mp4",
+   "rotated": false
+  },
+  {
+   "id": "rodeo--standing-rodeo",
+   "category": "rodeo",
+   "name": {
+    "en": "Standing Rodeo",
+    "ar": "الروديو الواقف"
+   },
+   "image": "assets/positions/rodeo--standing-rodeo.webp",
+   "video": "assets/positions/rodeo--standing-rodeo.mp4",
+   "rotated": false
+  },
+  {
+   "id": "rodeo--standing-twisted-rodeo",
+   "category": "rodeo",
+   "name": {
+    "en": "Standing Twisted Rodeo",
+    "ar": "الروديو الواقف الملتوي"
+   },
+   "image": "assets/positions/rodeo--standing-twisted-rodeo.webp",
+   "video": "assets/positions/rodeo--standing-twisted-rodeo.mp4",
+   "rotated": false
+  },
+  {
+   "id": "rodeo--twisted-rodeo",
+   "category": "rodeo",
+   "name": {
+    "en": "Twisted Rodeo",
+    "ar": "الروديو الملتوي"
+   },
+   "image": "assets/positions/rodeo--twisted-rodeo.webp",
+   "video": "assets/positions/rodeo--twisted-rodeo.mp4",
+   "rotated": false
+  },
+  {
+   "id": "saint--crabby-saint",
+   "category": "saint",
+   "name": {
+    "en": "Crabby Saint",
+    "ar": "القديس السلطعوني"
+   },
+   "image": "assets/positions/saint--crabby-saint.webp",
+   "video": "assets/positions/saint--crabby-saint.mp4",
+   "rotated": false
+  },
+  {
+   "id": "saint--folded-saint",
+   "category": "saint",
+   "name": {
+    "en": "Folded Saint",
+    "ar": "القديس المطوي"
+   },
+   "image": "assets/positions/saint--folded-saint.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "saint--kneeling-saint",
+   "category": "saint",
+   "name": {
+    "en": "Kneeling Saint",
+    "ar": "القديس الراكع"
+   },
+   "image": "assets/positions/saint--kneeling-saint.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "saint--kneeling-saint-180",
+   "category": "saint",
+   "name": {
+    "en": "Kneeling Saint (180°)",
+    "ar": "القديس الراكع (180°)"
+   },
+   "image": "assets/positions/saint--kneeling-saint-180.webp",
+   "video": null,
+   "rotated": true
+  },
+  {
+   "id": "saint--lazy-saint",
+   "category": "saint",
+   "name": {
+    "en": "Lazy Saint",
+    "ar": "القديس الكسول"
+   },
+   "image": "assets/positions/saint--lazy-saint.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "saint--mixed-saint",
+   "category": "saint",
+   "name": {
+    "en": "Mixed Saint",
+    "ar": "القديس المختلط"
+   },
+   "image": "assets/positions/saint--mixed-saint.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "saint--saint",
+   "category": "saint",
+   "name": {
+    "en": "Saint",
+    "ar": "القديس"
+   },
+   "image": "assets/positions/saint--saint.webp",
+   "video": "assets/positions/saint--saint.mp4",
+   "rotated": false
+  },
+  {
+   "id": "saint--saint-180",
+   "category": "saint",
+   "name": {
+    "en": "Saint (180°)",
+    "ar": "القديس (180°)"
+   },
+   "image": "assets/positions/saint--saint-180.webp",
+   "video": null,
+   "rotated": true
+  },
+  {
+   "id": "saint--wrapped-saint",
+   "category": "saint",
+   "name": {
+    "en": "Wrapped Saint",
+    "ar": "القديس الملتف"
+   },
+   "image": "assets/positions/saint--wrapped-saint.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "scissors--crabby-scissors",
+   "category": "scissors",
+   "name": {
+    "en": "Crabby Scissors",
+    "ar": "المقص السلطعوني"
+   },
+   "image": "assets/positions/scissors--crabby-scissors.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "scissors--kneeling-scissors",
+   "category": "scissors",
+   "name": {
+    "en": "Kneeling Scissors",
+    "ar": "المقص الراكع"
+   },
+   "image": "assets/positions/scissors--kneeling-scissors.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "scissors--scissored-flagpole",
+   "category": "scissors",
+   "name": {
+    "en": "Scissored Flagpole",
+    "ar": "السارية المتقاطعة"
+   },
+   "image": "assets/positions/scissors--scissored-flagpole.webp",
+   "video": "assets/positions/scissors--scissored-flagpole.mp4",
+   "rotated": false
+  },
+  {
+   "id": "scissors--scissors",
+   "category": "scissors",
+   "name": {
+    "en": "Scissors",
+    "ar": "المقص"
+   },
+   "image": "assets/positions/scissors--scissors.webp",
+   "video": "assets/positions/scissors--scissors.mp4",
+   "rotated": false
+  },
+  {
+   "id": "scissors--sitting-scissors",
+   "category": "scissors",
+   "name": {
+    "en": "Sitting Scissors",
+    "ar": "المقص الجالس"
+   },
+   "image": "assets/positions/scissors--sitting-scissors.webp",
+   "video": "assets/positions/scissors--sitting-scissors.mp4",
+   "rotated": false
+  },
+  {
+   "id": "scissors--twisted-kneeling-scissors",
+   "category": "scissors",
+   "name": {
+    "en": "Twisted Kneeling Scissors",
+    "ar": "المقص الملتوي الراكع"
+   },
+   "image": "assets/positions/scissors--twisted-kneeling-scissors.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "scissors--wrapped-scissors",
+   "category": "scissors",
+   "name": {
+    "en": "Wrapped Scissors",
+    "ar": "المقص الملتف"
+   },
+   "image": "assets/positions/scissors--wrapped-scissors.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "sinner--closed-sinner",
+   "category": "sinner",
+   "name": {
+    "en": "Closed Sinner",
+    "ar": "الخاطئ المغلق"
+   },
+   "image": "assets/positions/sinner--closed-sinner.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "sinner--folded-sinner",
+   "category": "sinner",
+   "name": {
+    "en": "Folded Sinner",
+    "ar": "الخاطئ المطوي"
+   },
+   "image": "assets/positions/sinner--folded-sinner.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "sinner--kneeling-sinner",
+   "category": "sinner",
+   "name": {
+    "en": "Kneeling Sinner",
+    "ar": "الخاطئ الراكع"
+   },
+   "image": "assets/positions/sinner--kneeling-sinner.webp",
+   "video": "assets/positions/sinner--kneeling-sinner.mp4",
+   "rotated": false
+  },
+  {
+   "id": "sinner--planted-closed-sinner",
+   "category": "sinner",
+   "name": {
+    "en": "Planted Closed Sinner",
+    "ar": "الخاطئ الثابت المغلق"
+   },
+   "image": "assets/positions/sinner--planted-closed-sinner.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "sinner--planted-sinner",
+   "category": "sinner",
+   "name": {
+    "en": "Planted Sinner",
+    "ar": "الخاطئ الثابت"
+   },
+   "image": "assets/positions/sinner--planted-sinner.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "sinner--pressed-sinner",
+   "category": "sinner",
+   "name": {
+    "en": "Pressed Sinner",
+    "ar": "الخاطئ المضغوط"
+   },
+   "image": "assets/positions/sinner--pressed-sinner.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "sinner--sinner",
+   "category": "sinner",
+   "name": {
+    "en": "Sinner",
+    "ar": "الخاطئ"
+   },
+   "image": "assets/positions/sinner--sinner.webp",
+   "video": "assets/positions/sinner--sinner.mp4",
+   "rotated": false
+  },
+  {
+   "id": "sinner--split-sinner",
+   "category": "sinner",
+   "name": {
+    "en": "Split Sinner",
+    "ar": "الخاطئ المنفرج"
+   },
+   "image": "assets/positions/sinner--split-sinner.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "sinner--tilted-sinner",
+   "category": "sinner",
+   "name": {
+    "en": "Tilted Sinner",
+    "ar": "الخاطئ المائل"
+   },
+   "image": "assets/positions/sinner--tilted-sinner.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "sinner--tucked-sinner",
+   "category": "sinner",
+   "name": {
+    "en": "Tucked Sinner",
+    "ar": "الخاطئ المنكمش"
+   },
+   "image": "assets/positions/sinner--tucked-sinner.webp",
+   "video": "assets/positions/sinner--tucked-sinner.mp4",
+   "rotated": false
+  },
+  {
+   "id": "sinner--wrapped-sinner",
+   "category": "sinner",
+   "name": {
+    "en": "Wrapped Sinner",
+    "ar": "الخاطئ الملتف"
+   },
+   "image": "assets/positions/sinner--wrapped-sinner.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "spoons--bent-spoon",
+   "category": "spoons",
+   "name": {
+    "en": "Bent Spoons",
+    "ar": "الملعقة المنحنية"
+   },
+   "image": "assets/positions/spoons--bent-spoon.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "spoons--bipolar-spoon",
+   "category": "spoons",
+   "name": {
+    "en": "Bipolar Spoons",
+    "ar": "الملعقة المتعاكسة"
+   },
+   "image": "assets/positions/spoons--bipolar-spoon.webp",
+   "video": "assets/positions/spoons--bipolar-spoon.mp4",
+   "rotated": false
+  },
+  {
+   "id": "spoons--crossed-spoon",
+   "category": "spoons",
+   "name": {
+    "en": "Crossed Spoons",
+    "ar": "الملعقة المتشابكة"
+   },
+   "image": "assets/positions/spoons--crossed-spoon.webp",
+   "video": "assets/positions/spoons--crossed-spoon.mp4",
+   "rotated": false
+  },
+  {
+   "id": "spoons--spoon",
+   "category": "spoons",
+   "name": {
+    "en": "Spoons",
+    "ar": "الملعقة"
+   },
+   "image": "assets/positions/spoons--spoon.webp",
+   "video": "assets/positions/spoons--spoon.mp4",
+   "rotated": false
+  },
+  {
+   "id": "spoons--wrapped-spoon",
+   "category": "spoons",
+   "name": {
+    "en": "Wrapped Spoons",
+    "ar": "الملعقة الملتفة"
+   },
+   "image": "assets/positions/spoons--wrapped-spoon.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "wheelbarrow--kneeling-wheelbarrow",
+   "category": "wheelbarrow",
+   "name": {
+    "en": "Kneeling Wheelbarrow",
+    "ar": "عربة اليد الراكعة"
+   },
+   "image": "assets/positions/wheelbarrow--kneeling-wheelbarrow.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "wheelbarrow--sitting-wheelbarrow",
+   "category": "wheelbarrow",
+   "name": {
+    "en": "Sitting Wheelbarrow",
+    "ar": "عربة اليد الجالسة"
+   },
+   "image": "assets/positions/wheelbarrow--sitting-wheelbarrow.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "wheelbarrow--supported-kneeling-wheelbarrow",
+   "category": "wheelbarrow",
+   "name": {
+    "en": "Supported Kneeling Wheelbarrow",
+    "ar": "عربة اليد المدعومة الراكعة"
+   },
+   "image": "assets/positions/wheelbarrow--supported-kneeling-wheelbarrow.webp",
+   "video": null,
+   "rotated": false
+  },
+  {
+   "id": "wheelbarrow--supported-wheelbarrow",
+   "category": "wheelbarrow",
+   "name": {
+    "en": "Supported Wheelbarrow",
+    "ar": "عربة اليد المدعومة"
+   },
+   "image": "assets/positions/wheelbarrow--supported-wheelbarrow.webp",
+   "video": "assets/positions/wheelbarrow--supported-wheelbarrow.mp4",
+   "rotated": false
+  },
+  {
+   "id": "wheelbarrow--wheelbarrow",
+   "category": "wheelbarrow",
+   "name": {
+    "en": "Wheelbarrow",
+    "ar": "عربة اليد"
+   },
+   "image": "assets/positions/wheelbarrow--wheelbarrow.webp",
+   "video": "assets/positions/wheelbarrow--wheelbarrow.mp4",
+   "rotated": false
+  }
+ ]
+}

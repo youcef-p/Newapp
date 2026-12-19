@@ -1,0 +1,21 @@
+{
+  "name": "mawadda",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Mawadda - offline couples app (English / Arabic)",
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\"",
+    "serve": "python3 -m http.server 8080 --directory www",
+    "assets": "python3 scripts/build_manifest.py ./positions-source",
+    "sync": "npx cap sync android",
+    "open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0"
+  }
+}
