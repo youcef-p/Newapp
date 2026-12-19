@@ -1,0 +1,26 @@
+name: Extract uploaded archive
+on:
+  push:
+    branches: [main]
+    paths:
+      - "mawadda-stage1.zip"
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract and commit
+        run: |
+          test -f mawadda-stage1.zip
+          unzip -oq mawadda-stage1.zip -d .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mawadda
+          if git diff --cached --quiet; then
+            echo "No extracted-file changes."
+            exit 0
+          fi
+          git commit -m "Extract mawadda-stage1.zip"
+          git push
